@@ -1,1 +1,1 @@
-# **Testing Git th
+# **Testing Git through GUI (graphical user interface)**
